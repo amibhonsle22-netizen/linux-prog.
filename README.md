@@ -1,2 +1,2 @@
-# linux-prog.
+# linux-project.
 INT MSc 
